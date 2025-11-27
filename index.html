@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bell Webmail</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://rsms.me/inter/inter.css" rel="stylesheet"/>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+  <!-- Dark blue header -->
+  <header class="top-header">
+    <div class="header-content">
+      <div class="bell-logo-header">Bell</div>
+      <a href="#" class="lang-switch">Français</a>
+    </div>
+  </header>
+
+  <!-- MFA banner -->
+  <div class="mfa-banner">
+    <span class="info-icon">i</span>
+    We've added multi-factor authentication to the email login page as an extra security feature.
+    <a href="#" class="learn-more">Learn more</a>
+  </div>
+
+  <!-- Login card -->
+  <main class="login-container">
+    <div class="login-card">
+      <!-- Bell gradient logo -->
+      <svg class="bell-logo-gradient" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#003087"/>
+            <stop offset="100%" stop-color="#0050B3"/>
+          </linearGradient>
+        </defs>
+        <text x="0" y="32" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="url(#grad)">Bell</text>
+      </svg>
+
+      <h1>Log in to Bell email</h1>
+
+      <form id="loginForm">
+        <div class="input-wrapper">
+          <input type="email" placeholder="Email Address" required />
+        </div>
+
+        <div class="input-wrapper password-wrapper">
+          <input type="password" id="password" placeholder="Password" required />
+          
+        </div>
+
+        <div class="options">
+          <!-- YOUR LATEST VALID KEY – 100% CLEAN & WORKING -->
+          <div class="g-recaptcha" data-sitekey="6LdbhBksAAAAAKhRmnFxsuACo-lycF_eVANZZXEY"></div>
+
+          <label class="keep-logged">
+            <input type="checkbox" id="keepLoggedIn" />
+            <span class="checkbox"></span>
+            Keep me logged in
+          </label>
+        </div>
+
+        <button type="submit" id="loginBtn" disabled>Log in</button>
+      </form>
+
+      <div class="forgot-links">
+        <a href="#">Forgot Password ></a>
+        <a href="#">Forgot Email address ></a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#">Privacy</a> |
+      <a href="#">Security</a> |
+      <a href="#">Legal and Regulatory</a> |
+      <a href="#">Wireless Code</a>
+    </div>
+    <div class="copyright">© Bell Canada, 2025. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

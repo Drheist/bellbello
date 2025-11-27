@@ -1,0 +1,49 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:#f5f7fa;display:flex;flex-direction:column;min-height:100vh;color:#333}
+
+.top-header{background:#003087;color:#fff;padding:16px 40px}
+.header-content{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.bell-logo-header{font-size:28px;font-weight:800;letter-spacing:-0.5px}
+.lang-switch{color:#fff;text-decoration:none;font-weight:500;font-size:15px}
+.lang-switch:hover{text-decoration:underline}
+
+.mfa-banner{background:#e8f4ff;color:#0066ff;padding:14px 40px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:10px}
+.info-icon{width:20px;height:20px;border:2px solid #0066ff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:13px;flex-shrink:0}
+.learn-more{text-decoration:underline;margin-left:4px}
+.learn-more:hover{color:#003087}
+
+.login-container{flex:1;display:flex;justify-content:center;align-items:center;padding:40px 20px}
+.login-card{background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.08);padding:50px 40px;max-width:400px;width:100%;text-align:center}
+.bell-logo-gradient{height:48px;margin-bottom:20px}
+h1{font-size:24px;font-weight:700;color:#000;margin-bottom:32px}
+
+.input-wrapper{margin-bottom:20px;position:relative}
+.input-wrapper input{width:100%;padding:14px 16px;border:1px solid #d0d5dd;border-radius:8px;font-size:16px}
+.input-wrapper input:focus{outline:none;border-color:#0066ff;box-shadow:0 0 0 3px rgba(0,102,255,0.15)}
+.input-wrapper input::placeholder{color:#9ca3af}
+
+.eye-toggle{position:absolute;right:14px;top:50%;transform:translateY(-50%);cursor:pointer;font-size:20px;color:#9ca3af}
+.eye-toggle::before{content:"View"}
+.password-wrapper.show .eye-toggle::before{content:"Hide"}
+.eye-toggle:hover{color:#0066ff}
+
+.options{margin:28px 0;text-align:left}
+.g-recaptcha{margin-bottom:20px}
+.keep-logged{display:flex;align-items:center;gap:10px;font-size:14px;cursor:pointer;user-select:none;margin-top:16px}
+.custom-check{width:18px;height:18px;border:2px solid #9ca3af;border-radius:4px;position:relative}
+.custom-check::after{content:"";position:absolute;width:6px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);top:2px;left:5px;transition:0.2s}
+.keep-logged input:checked ~ .custom-check{background:#0066ff;border-color:#0066ff}
+.keep-logged input:checked ~ .custom-check::after{transform:rotate(45deg) scale(1)}
+
+#loginBtn{width:100%;padding:16px;background:#003087;color:#fff;font-size:16px;font-weight:700;border:none;border-radius:50px;cursor:pointer;transition:background .3s;margin-top:8px}
+#loginBtn:hover:not(:disabled){background:#002266}
+#loginBtn:disabled{background:#94a3b8;cursor:not-allowed}
+
+.forgot-links{margin-top:28px;text-align:left;font-size:14px}
+.forgot-links a{color:#0066ff;text-decoration:none;font-weight:500;display:block;margin:10px 0}
+.forgot-links a:hover{text-decoration:underline}
+
+.site-footer{background:#f5f7fa;padding:40px 20px;text-align:center;font-size:14px;width:100%}
+.footer-links a{color:#0066ff;text-decoration:none;margin:0 14px;font-weight:500}
+.footer-links a:hover{text-decoration:underline}
+.copyright{margin-top:14px;color:#666;font-size:13px}
